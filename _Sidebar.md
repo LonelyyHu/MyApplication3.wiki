@@ -9,8 +9,8 @@
   * [[Outline|server/server_outline]]
 * [[SQL|pages/sql/]]
   * [[Outline|sql/sql_outline]]
-* [[GIT|pages/git/]]
-  * [[Outline|git/git_outline]]
+* GIT
+  * [[git指令筆記|git_commands]]
 * [[Jenkins|pages/jenkins/]]
   * [[Outline|jenkins/jenkins-outline]]
 * [[Production|pages/production/]]
